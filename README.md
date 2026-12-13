@@ -1,30 +1,46 @@
-<h1 align="center">Hi 👋, I'm Atif Islam Arian</h1>
-<h3 align="center">A struggling student</h3>
+<p align="center">
+  <img src="assets/case.svg" width="100%" alt="Atif Islam Arian: a case-opening reel of projects that lands on the thesis">
+</p>
 
-- 👨‍💻 All of my projects are available [Here](https://github.com/AtifArian?tab=repositories)
+<p align="center">
+  Building real-time vision for surgical robots at BRAC University. On the side: dev tools, shaders and circuits.
+</p>
 
-## 👥 Collaborations
+<p align="center">
+  <a href="https://linkedin.com/in/at1f"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://x.com/at1f007"><img src="https://img.shields.io/badge/X-111114?style=flat-square&logo=x&logoColor=white" alt="X"></a>
+  <a href="https://twitch.tv/AT1F_"><img src="https://img.shields.io/badge/Twitch-9146FF?style=flat-square&logo=twitch&logoColor=white" alt="Twitch"></a>
+  <a href="https://instagram.com/_at1f_"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram"></a>
+  <a href="mailto:atif.arian007@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+</p>
 
-- [Loan Prediction Model](https://github.com/DigontaDas/Loan-prediction-model)
-- [Trippin](https://github.com/shahriarabid191/trippin)
+## 🛒 Buy menu
 
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/arian.r15) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/_at1f_) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/at1f) [![Twitch](https://img.shields.io/badge/Twitch-%239146FF.svg?logo=Twitch&logoColor=white)](https://twitch.tv/AT1F_) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/at1f007) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:atif.arian007@gmail.com) 
+```
+$16000  BUY MENU · atif                                    round 26 / 2026
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![OpenGL](https://img.shields.io/badge/OpenGL-%23FFFFFF.svg?style=for-the-badge&logo=opengl) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=for-the-badge&logo=Adobe%20Premiere%20Pro&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=AtifArian&theme=aura&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=AtifArian&theme=aura&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=AtifArian&theme=aura&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+PISTOLS · languages    RIFLES · ml             HEAVY · graphics    GEAR · tools
+1  Python      $700    5  PyTorch     $3100    8  WebGL2   $2700   +  Figma      $650
+2  C           $200    6  TensorFlow  $2900    9  OpenGL   $1900   +  Premiere   $400
+3  Java        $500    7  sklearn     $1800    0  TS       $1200   +  Electron   $1000
+4  PHP         $300       pandas      $800                         +  Modal      $900
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=AtifArian&theme=aura&no-frame=false&no-bg=true&margin-w=4)
+                                                                   ✓ FULL BUY
+```
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=AtifArian&limit=5&theme=aura&combine_all_yearly_contributions=true)
+## 📋 Scoreboard
 
----
-[![](https://visitcount.itsvg.in/api?id=AtifArian&icon=0&color=0)](https://visitcount.itsvg.in)
+| | Project | Role | Stack | Status | MVP |
+|:-:|---|---|---|---|:-:|
+| 🟨 | **Organ segmentation for surgical robots** · thesis (private) | research | PyTorch | 🟢 live | ★★★ |
+| 🟪 | [**gpuflare**](https://github.com/AtifArian/gpuflare): cloud GPUs from your own computer | tooling | Python · Modal | 🟢 v0.1 | ★★ |
+| 🟪 | [**Realtime background removal**](https://github.com/AtifArian/Realtime-Background-Removal): RVM reproduced at 1080p | research | PyTorch | ✅ done | ★★ |
+| 🟪 | [**Koi Pond**](https://github.com/AtifArian/Koi-Pond): a text-glyph pond in raw WebGL2 | graphics | TypeScript · WebGL2 | ✅ done | ★ |
+| 🟦 | [**EchoVolt**](https://github.com/AtifArian/EchoVolt): ultrasound into a 3-bit flash ADC | hardware | Arduino | ✅ done | ★ |
+| 🟦 | [**Event invoice generator**](https://github.com/AtifArian/Event-Planning-Invoice-Generator): desktop app | app | Electron · SQLite | ✅ done | ★ |
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<sub>🟨 legendary · 🟪 flagship · 🟦 solid build</sub>
+
+**Duo queue:** [Loan prediction model](https://github.com/DigontaDas/Loan-prediction-model) · [Trippin](https://github.com/shahriarabid191/trippin)
+
+<p align="center"><sub>GG WP · <a href="https://github.com/AtifArian?tab=repositories">full match history →</a></sub></p>
